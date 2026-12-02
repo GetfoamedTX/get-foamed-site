@@ -21,13 +21,6 @@ export default function Footer() {
 
         <p className="mt-6 text-white/85">Serving {b.serviceAreaShort}</p>
 
-        <ul className="mt-4 flex flex-wrap justify-center gap-2">
-          {b.serviceAreas.map((area) => (
-            <li key={area} className="rounded-full bg-white/8 px-3 py-1 text-xs font-600 text-white/75">
-              {area}
-            </li>
-          ))}
-        </ul>
 
         <a
           href={`mailto:${b.email}`}

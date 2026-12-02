@@ -7,7 +7,7 @@ export default function Glow() {
   return (
     <section className="relative overflow-hidden py-20 lg:py-28 bg-[linear-gradient(135deg,#001a0d_0%,#003322_50%,#001a33_100%)]">
       {/* neon glow blobs */}
-      <div className="pointer-events-none absolute inset-0 [background:radial-gradient(ellipse_at_30%_50%,rgba(0,255,150,0.18),transparent_50%),radial-gradient(ellipse_at_70%_50%,rgba(0,200,255,0.18),transparent_50%)]" />
+      <div className="pointer-events-none absolute inset-0 [background:radial-gradient(ellipse_at_85%_90%,rgba(0,255,150,0.14),transparent_45%),radial-gradient(ellipse_at_15%_95%,rgba(0,200,255,0.12),transparent_45%)] lg:[background:radial-gradient(ellipse_at_30%_50%,rgba(0,255,150,0.18),transparent_50%),radial-gradient(ellipse_at_70%_50%,rgba(0,200,255,0.18),transparent_50%)]" />
 
       <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -39,7 +39,7 @@ export default function Glow() {
           </div>
 
           <figure className="relative rounded-3xl overflow-hidden aspect-[3/4] max-w-sm mx-auto w-full border-2 border-glow-green/30 shadow-[0_20px_60px_rgba(0,255,150,0.25)]">
-            <img src={g.image} alt="Glow in the dark foam party" loading="lazy" className="w-full h-full object-cover" />
+            <img src={g.image} alt="Glow in the dark foam party" loading="lazy" decoding="async" width="1050" height="1400" className="w-full h-full object-cover" />
           </figure>
         </div>
       </div>

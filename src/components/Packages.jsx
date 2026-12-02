@@ -8,7 +8,7 @@ export default function Packages() {
   return (
     <section
       id="packages"
-      className="relative py-20 lg:py-28 bg-gradient-to-b from-brand-50 to-brand-100/60 scroll-mt-20"
+      className="relative py-20 lg:py-28 bg-gradient-to-b from-brand-50 to-brand-100/60"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading eyebrow={p.eyebrow} heading={p.heading} intro={p.intro} />
@@ -26,7 +26,10 @@ export default function Packages() {
                 <img
                   src={plan.image}
                   alt={plan.name}
-                  loading="lazy"
+                  loading="eager"
+                  decoding="async"
+                  width="900"
+                  height="1200"
                   className="w-full h-full object-cover object-[center_32%]"
                 />
                 {plan.popular && (

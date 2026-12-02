@@ -5,7 +5,7 @@ import CtaButton from "./CtaButton.jsx"
 export default function About() {
   const a = config.about
   return (
-    <section id="what-is" className="relative py-20 lg:py-28 bg-white scroll-mt-20">
+    <section id="what-is" className="relative py-20 lg:py-28 bg-white">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Text */}
@@ -32,10 +32,10 @@ export default function About() {
           {/* Photo collage */}
           <div className="relative h-[360px] sm:h-[460px] max-w-lg mx-auto w-full">
             <figure className="absolute top-0 left-0 w-[64%] h-[70%] rounded-3xl overflow-hidden shadow-[0_20px_50px_rgba(13,74,138,0.18)] -rotate-3 ring-4 ring-white">
-              <img src={a.image1} alt="Child enjoying a foam party" loading="lazy" className="w-full h-full object-cover" />
+              <img src={a.image1} alt="Child enjoying a foam party" loading="lazy" decoding="async" width="900" height="1200" className="w-full h-full object-cover" />
             </figure>
             <figure className="absolute bottom-0 right-0 w-[60%] h-[62%] rounded-3xl overflow-hidden shadow-[0_20px_50px_rgba(13,74,138,0.18)] rotate-3 ring-4 ring-white">
-              <img src={a.image2} alt="Kids playing in the foam" loading="lazy" className="w-full h-full object-cover" />
+              <img src={a.image2} alt="Kids playing in the foam" loading="lazy" decoding="async" width="900" height="1200" className="w-full h-full object-cover" />
             </figure>
           </div>
         </div>

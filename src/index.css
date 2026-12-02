@@ -43,7 +43,31 @@
 /* ------------------------------------------------------------------ */
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 5rem;
+  /* offsets anchor jumps for the fixed header (64px mobile / 68px desktop) */
+  scroll-padding-top: 4.75rem;
+}
+
+/* room at the bottom so the sticky mobile "Book Your Party" bar never hides the last content */
+@media (max-width: 1023px) {
+  body { padding-bottom: 5rem; }
+}
+
+/* iOS Safari renders date/time inputs wider than other fields and drops their padding.
+   Force them to behave like the rest of the form. */
+input[type="date"],
+input[type="time"] {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 3.25rem;
+  line-height: 1.5;
+}
+input[type="date"]::-webkit-date-and-time-value,
+input[type="time"]::-webkit-date-and-time-value {
+  text-align: left;
+  min-height: 1.5em;
 }
 
 body {

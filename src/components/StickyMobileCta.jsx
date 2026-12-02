@@ -22,10 +22,10 @@ export default function StickyMobileCta() {
   if (!show) return null
 
   return (
-    <div className="lg:hidden fixed bottom-0 inset-x-0 z-40 p-3 animate-pop-up">
+    <div className="lg:hidden fixed bottom-0 inset-x-0 z-40 px-3 pt-2 pb-[max(0.5rem,env(safe-area-inset-bottom))] animate-pop-up">
       <a
         href={`#${config.cta.targetId}`}
-        className="flex items-center justify-center gap-2 w-full rounded-full bg-accent-500 px-6 py-4 font-display text-navy text-lg shadow-[0_-2px_24px_-4px_rgba(240,165,0,0.7)] active:scale-[0.98] transition-transform"
+        className="flex items-center justify-center gap-2 w-full rounded-full bg-accent-500 px-6 py-3 font-display text-navy text-base shadow-[0_-2px_24px_-4px_rgba(240,165,0,0.7)] active:scale-[0.98] transition-transform"
       >
         <Icon name="calendar" className="w-5 h-5" />
         {config.cta.label}
