@@ -1,0 +1,75 @@
+import { config } from "../config.js"
+import Icon from "./Icon.jsx"
+
+export default function Footer() {
+  const b = config.business
+  const year = new Date().getFullYear()
+
+  return (
+    <footer className="relative bg-navy text-white/70">
+      <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-16 text-center">
+        {b.logoUrl ? (
+          <img src={b.logoUrl} alt={b.name} className="h-24 sm:h-28 w-auto mx-auto" />
+        ) : (
+          <div className="font-display text-3xl text-accent-500 tracking-wide">{b.shortName}</div>
+        )}
+
+        <div className="mt-4 inline-flex items-center gap-2 rounded-full bg-accent-500/12 border border-accent-500/35 px-4 py-1.5 text-xs font-700 uppercase tracking-wider text-accent-500">
+          <Icon name="star" className="w-3.5 h-3.5" />
+          Veteran-Owned Business
+        </div>
+
+        <p className="mt-6 text-white/85">Serving {b.serviceAreaShort}</p>
+
+        <ul className="mt-4 flex flex-wrap justify-center gap-2">
+          {b.serviceAreas.map((area) => (
+            <li key={area} className="rounded-full bg-white/8 px-3 py-1 text-xs font-600 text-white/75">
+              {area}
+            </li>
+          ))}
+        </ul>
+
+        <a
+          href={`mailto:${b.email}`}
+          className="mt-6 inline-flex items-center gap-2 text-accent-500 hover:underline"
+        >
+          <Icon name="mail" className="w-4 h-4" />
+          {b.email}
+        </a>
+
+        {b.phone && (
+          <div className="mt-2">
+            <a
+              href={`tel:${b.phone.replace(/[^0-9+]/g, "")}`}
+              className="inline-flex items-center gap-2 text-white/80 hover:text-accent-500 transition-colors"
+            >
+              <Icon name="phone" className="w-4 h-4" />
+              {b.phone}
+            </a>
+          </div>
+        )}
+
+        <p className="mt-6 text-sm text-white/50 italic">{config.footer.blurb}</p>
+
+        {b.facebookUrl && (
+          <div className="mt-7">
+            <a
+              href={b.facebookUrl}
+              target="_blank"
+              rel="noopener"
+              className="inline-flex items-center gap-2.5 rounded-full bg-[#1877f2] px-7 py-3 font-display text-white text-sm shadow-[0_4px_15px_rgba(24,119,242,0.4)] hover:-translate-y-0.5 transition-transform"
+            >
+              <Icon name="facebook" className="w-4.5 h-4.5" />
+              Follow Us On Facebook
+            </a>
+          </div>
+        )}
+
+        <div className="mt-10 mx-auto max-w-xl h-px bg-white/10" />
+        <p className="mt-6 text-xs text-white/40">
+          © {year} {config.footer.copyrightName}. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+  )
+}

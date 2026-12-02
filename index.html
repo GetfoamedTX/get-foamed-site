@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>Get Foamed | Houston's Veteran-Owned Foam Party Experience</title>
+    <meta
+      name="description"
+      content="Houston's veteran-owned foam party experience. Based in New Caney, serving all of greater Houston — Conroe, Spring, Humble, Katy, Cypress, Tomball & The Woodlands. Book your foam party today!"
+    />
+    <meta name="theme-color" content="#0a0a1a" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Get Foamed | Houston's Veteran-Owned Foam Party Experience" />
+    <meta
+      property="og:description"
+      content="Mountains of foam delivered to your event. Birthday parties, schools, corporate events. Veteran-owned, North Houston local."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/images/hero.jpg" />
+
+    <!-- Brand fonts: Fredoka One (display) + DM Sans (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!--
+      Hidden static form so Netlify's build bot can detect the form fields.
+      The live, styled form is rendered by React and posts to this same form name.
+      Keep these field names in sync with src/components/BookingForm.jsx
+    -->
+    <form name="booking" netlify netlify-honeypot="bot-field" hidden>
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <input type="date" name="date" />
+      <input type="time" name="time" />
+      <input type="text" name="party-type" />
+      <input type="number" name="guests" />
+      <input type="text" name="city" />
+      <textarea name="message"></textarea>
+    </form>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
