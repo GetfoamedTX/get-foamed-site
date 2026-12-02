@@ -8,6 +8,7 @@ import Glow from "./components/Glow.jsx"
 import Gallery from "./components/Gallery.jsx"
 import WhatYouNeed from "./components/WhatYouNeed.jsx"
 import FAQ from "./components/FAQ.jsx"
+import BookingTerms from "./components/BookingTerms.jsx"
 import BookingForm from "./components/BookingForm.jsx"
 import Footer from "./components/Footer.jsx"
 import StickyMobileCta from "./components/StickyMobileCta.jsx"
@@ -26,6 +27,7 @@ export default function App() {
         <Gallery />
         <WhatYouNeed />
         <FAQ />
+        <BookingTerms />
         <BookingForm />
       </main>
       <Footer />

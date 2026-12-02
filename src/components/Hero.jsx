@@ -10,8 +10,8 @@ export default function Hero() {
       id="hero"
       className="relative isolate overflow-hidden bg-gradient-to-b from-brand-50 via-white to-white pt-20 lg:pt-28 pb-40 lg:pb-48"
     >
-      <div className="pointer-events-none absolute -top-16 -left-16 w-72 h-72 rounded-full bg-brand-200/30 blur-3xl" />
-      <div className="pointer-events-none absolute top-10 -right-20 w-80 h-80 rounded-full bg-accent-200/30 blur-3xl" />
+      <div className="pointer-events-none hidden lg:block absolute -top-16 -left-16 w-72 h-72 rounded-full bg-brand-200/30 blur-3xl" />
+      <div className="pointer-events-none hidden lg:block absolute top-10 -right-20 w-80 h-80 rounded-full bg-accent-200/30 blur-3xl" />
 
       <Bubbles count={18} riseHeight={640} />
 
@@ -94,6 +94,10 @@ function HeroMedia() {
             src={image}
             alt="A kid beaming in a mountain of Get Foamed foam"
             fetchPriority="high"
+            loading="eager"
+            decoding="async"
+            width="1050"
+            height="1400"
             className="absolute inset-0 h-full w-full object-cover object-[50%_60%]"
           />
         ) : (

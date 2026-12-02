@@ -6,9 +6,9 @@ export default function WhatYouNeed() {
   return (
     <section
       id="how"
-      className="relative overflow-hidden py-20 lg:py-28 bg-gradient-to-b from-brand-500 to-brand-700 scroll-mt-20"
+      className="relative overflow-hidden py-20 lg:py-28 bg-gradient-to-b from-brand-500 to-brand-700"
     >
-      <div className="pointer-events-none absolute inset-0 [background:radial-gradient(circle_at_10%_20%,rgba(255,255,255,0.08),transparent_30%),radial-gradient(circle_at_90%_80%,rgba(255,255,255,0.06),transparent_30%)]" />
+      <div className="pointer-events-none absolute inset-0 hidden md:block [background:radial-gradient(circle_at_10%_20%,rgba(255,255,255,0.08),transparent_30%),radial-gradient(circle_at_90%_80%,rgba(255,255,255,0.06),transparent_30%)]" />
 
       <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto">
@@ -26,7 +26,7 @@ export default function WhatYouNeed() {
           {h.items.map((item, i) => (
             <div
               key={i}
-              className="rounded-3xl bg-white/8 backdrop-blur-md border border-white/15 p-9 text-center text-white transition-all duration-300 hover:bg-white/12 hover:-translate-y-1.5"
+              className="relative z-10 rounded-3xl bg-brand-800/60 md:bg-white/8 md:backdrop-blur-md border border-white/15 p-7 sm:p-9 text-center text-white transition-all duration-300 hover:bg-white/12 hover:-translate-y-1.5"
             >
               <div className="mx-auto grid place-items-center w-20 h-20 rounded-3xl bg-accent-500 text-navy shadow-[0_8px_25px_rgba(240,165,0,0.4)]">
                 <Icon name={item.icon} className="w-9 h-9" />

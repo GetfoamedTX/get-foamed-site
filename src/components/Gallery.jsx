@@ -37,7 +37,7 @@ export default function Gallery() {
   return (
     <section
       id="gallery"
-      className="relative py-20 lg:py-28 bg-gradient-to-b from-brand-50 to-white scroll-mt-20"
+      className="relative py-20 lg:py-28 bg-gradient-to-b from-brand-50 to-white"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading eyebrow={g.eyebrow} heading={g.heading} intro={g.intro} />
@@ -56,6 +56,7 @@ export default function Gallery() {
                 src={img.src}
                 alt={img.alt}
                 loading="lazy"
+                decoding="async"
                 className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-110 group-hover:brightness-75"
               />
               <span className="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-opacity text-white">

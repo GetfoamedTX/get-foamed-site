@@ -11,7 +11,7 @@ export default function FAQ() {
   return (
     <section
       id="faq"
-      className="relative py-20 lg:py-28 bg-gradient-to-b from-brand-50/60 to-white scroll-mt-20"
+      className="relative py-20 lg:py-28 bg-gradient-to-b from-brand-50/60 to-white"
     >
       <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <SectionHeading eyebrow={f.eyebrow} heading={f.heading} />

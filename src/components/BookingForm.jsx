@@ -17,7 +17,7 @@ const FIELDS = [
   { name: "time", label: "Preferred Time", type: "time" },
   { name: "party-type", label: "Party Type", type: "select", required: true, full: true },
   { name: "guests", label: "Number of Guests", type: "number", placeholder: "e.g. 25", min: 1 },
-  { name: "city", label: "Event City", type: "text", placeholder: "e.g. Conroe" },
+  { name: "city", label: "Event City", type: "text", placeholder: "e.g. New Caney" },
 ]
 
 export default function BookingForm() {
@@ -51,7 +51,7 @@ export default function BookingForm() {
   return (
     <section
       id="booking"
-      className="relative overflow-hidden py-20 lg:py-28 bg-gradient-to-br from-brand-700 via-navy-2 to-navy scroll-mt-20"
+      className="relative overflow-hidden py-20 lg:py-28 bg-gradient-to-br from-brand-700 via-navy-2 to-navy"
     >
       <Bubbles count={16} riseHeight={560} className="on-dark opacity-50" />
 
