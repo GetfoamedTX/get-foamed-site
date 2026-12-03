@@ -41,8 +41,11 @@ export default function BookingForm() {
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body: encode(data),
       })
-      if (res.ok || import.meta.env.DEV) setStatus("success")
-      else setStatus("error")
+      if (res.ok || import.meta.env.DEV) {
+        setStatus("success")
+        // Meta Pixel: count a booking request as a Lead (only after Netlify accepts it)
+        if (res.ok && typeof window.fbq === "function") window.fbq("track", "Lead")
+      } else setStatus("error")
     } catch {
       setStatus("error")
     }
