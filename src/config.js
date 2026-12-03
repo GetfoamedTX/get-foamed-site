@@ -156,7 +156,7 @@ export const config = {
           "Church VBS and family events",
           "HOA and apartment community events",
           "Block parties and festivals",
-          "Color foam and Glow UV foam events",
+          "Glow UV foam events",
         ],
         ctaLabel: "Get A Custom Quote",
         ctaVariant: "secondary",
@@ -164,7 +164,7 @@ export const config = {
     ],
     infoPills: [
       { icon: "clock", text: "+$150 per additional hour" },
-      { icon: "palette", text: "Color or Glow UV foam available" },
+      { icon: "sparkles", text: "Glow UV foam available" },
       { icon: "route", text: "Free travel within 30 min of New Caney" },
       { icon: "route", text: "$25 for 30 to 45 min, $50 for 45 to 60 min" },
     ],
@@ -220,7 +220,6 @@ export const config = {
       { src: "/images/gallery-12.webp", alt: "Backyard driveway covered in foam" },
       { src: "/images/gallery-13.webp", alt: "Large foam party event setup" },
       { src: "/images/gallery-14.webp", alt: "Girl running through the foam" },
-      { src: "/images/gallery-15.webp", alt: "Girl with arms out in the foam" },
     ],
   },
 
@@ -274,8 +273,8 @@ export const config = {
         a: "One cannon keeps about 30 kids in the foam at once. For bigger groups, schools, and field days, we run short rotations so every kid gets a turn, and we size the booking by time, not by headcount. There's no per-kid charge.",
       },
       {
-        q: "Do you offer glow or color foam?",
-        a: "Absolutely. UV glow foam (green & blue) and color foam are available as add-ons to any package. Perfect for teen parties, graduations, and nighttime events.",
+        q: "Do you offer glow foam?",
+        a: "Yes. UV glow foam in green and blue is available as an add-on to any package. Perfect for teen parties, graduations, and nighttime events.",
       },
     ],
   },
@@ -305,7 +304,7 @@ export const config = {
       "Larger Group or Custom Event",
       "School, Daycare, or Field Day",
       "Church, HOA, or Community Event",
-      "Glow or Color Foam Event",
+      "Glow Foam Event",
       "Not Sure, Help Me Pick",
     ],
     perks: [
