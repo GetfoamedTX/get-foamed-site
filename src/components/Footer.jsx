@@ -62,6 +62,9 @@ export default function Footer() {
         <p className="mt-6 text-xs text-white/40">
           © {year} {config.footer.copyrightName}. All Rights Reserved.
         </p>
+        <p className="mt-3 mx-auto max-w-xl text-xs leading-relaxed text-white/50">
+          Privacy: this site uses the Meta Pixel to see which ads bring visitors and booking requests. Meta may set cookies and collect browsing data. Booking form details go only to us and are never sold. You can limit ad tracking in your Facebook ad settings or by blocking cookies in your browser.
+        </p>
       </div>
     </footer>
   )
