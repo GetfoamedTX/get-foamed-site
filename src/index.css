@@ -4,8 +4,8 @@
 /*  Theme tokens (Tailwind v4 @theme → generates utilities)            */
 /* ------------------------------------------------------------------ */
 @theme {
-  --font-display: "Fredoka One", "Fredoka", ui-sans-serif, system-ui, cursive;
-  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bangers", "Impact", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Barlow", ui-sans-serif, system-ui, sans-serif;
 
   /* Brand blue */
   --color-brand-50: #eef6fd;
@@ -77,15 +77,34 @@ body {
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   overflow-x: hidden;
-  /* Fredoka One is a single weight — don't let the browser fake bolder weights */
+  /* Bangers is a single weight: don't let the browser fake bolder weights */
   font-synthesis: none;
 }
 
 h1, h2, h3, h4, .font-display {
   font-family: var(--font-display);
   font-weight: 400;
-  line-height: 1.12;
-  letter-spacing: 0.01em;
+  line-height: 1;
+  letter-spacing: 0.03em;
+}
+
+/* Comic lettering, pulled from the logo: hard offset shadow, no blur. */
+h2 {
+  text-shadow: 2px 2px 0 rgba(240, 165, 0, 0.6);
+}
+
+/* The one loud moment: the hero headline, set like the logo's "GET". */
+.comic-hero {
+  display: inline-block;
+  color: var(--color-navy);
+  transform: rotate(-2deg);
+  text-shadow:
+    3px 3px 0 var(--color-accent-500),
+    6px 6px 0 var(--color-brand-500);
+  line-height: 0.95;
+}
+@media (prefers-reduced-motion: reduce) {
+  .comic-hero { transform: none; }
 }
 
 ::selection {

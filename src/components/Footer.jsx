@@ -14,7 +14,7 @@ export default function Footer() {
           <div className="font-display text-3xl text-accent-500 tracking-wide">{b.shortName}</div>
         )}
 
-        <div className="mt-4 inline-flex items-center gap-2 rounded-full bg-accent-500/12 border border-accent-500/35 px-4 py-1.5 text-xs font-700 uppercase tracking-wider text-accent-500">
+        <div className="mt-4 inline-flex items-center gap-2 rounded-full bg-accent-500/12 border border-accent-500/35 px-4 py-1.5 text-sm font-700 text-accent-500">
           <Icon name="star" className="w-3.5 h-3.5" />
           Veteran-Owned Business
         </div>

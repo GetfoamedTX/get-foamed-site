@@ -12,10 +12,7 @@ export default function WhatYouNeed() {
 
       <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto">
-          <span className="inline-block rounded-full bg-accent-500/20 px-3.5 py-1 text-sm font-700 uppercase tracking-wider text-accent-300">
-            {h.eyebrow}
-          </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-[2.75rem] text-white leading-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-[2.75rem] text-white leading-tight">
             {h.headingLine1}
             <br />
             {h.headingLine2}

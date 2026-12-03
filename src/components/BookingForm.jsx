@@ -57,10 +57,7 @@ export default function BookingForm() {
 
       <div className="relative z-10 mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
         <div className="text-center text-white">
-          <span className="inline-block rounded-full bg-accent-500/20 px-3.5 py-1 text-sm font-700 uppercase tracking-wider text-accent-300">
-            {b.eyebrow}
-          </span>
-          <h2 className="mt-3 text-3xl sm:text-4xl lg:text-5xl">{b.heading}</h2>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl">{b.heading}</h2>
           <p className="mt-4 text-lg text-white/85 max-w-xl mx-auto">{b.intro}</p>
         </div>
 
@@ -158,7 +155,7 @@ const inputClass =
 
 function Label({ htmlFor, children }) {
   return (
-    <label htmlFor={htmlFor} className="block text-xs font-700 uppercase tracking-wide text-brand-600 mb-1.5">
+    <label htmlFor={htmlFor} className="block text-sm font-700 text-brand-700 mb-1.5">
       {children}
     </label>
   )

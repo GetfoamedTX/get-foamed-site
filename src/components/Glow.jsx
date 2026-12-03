@@ -12,11 +12,8 @@ export default function Glow() {
       <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <span className="text-sm font-700 uppercase tracking-[0.2em] text-glow-green">
-              {g.eyebrow}
-            </span>
             <h2
-              className="mt-3 text-3xl sm:text-4xl lg:text-5xl text-white"
+              className="text-3xl sm:text-4xl lg:text-5xl text-white"
               style={{ textShadow: "0 0 30px rgba(0,255,150,0.4)" }}
             >
               {g.heading}

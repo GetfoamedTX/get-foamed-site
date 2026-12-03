@@ -10,10 +10,7 @@ export default function About() {
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Text */}
           <div>
-            <span className="inline-block rounded-full bg-accent-500/12 px-3.5 py-1 text-sm font-700 uppercase tracking-wider text-accent-600">
-              {a.eyebrow}
-            </span>
-            <h2 className="mt-4 text-3xl sm:text-4xl lg:text-[2.75rem] text-navy">
+            <h2 className="text-3xl sm:text-4xl lg:text-[2.75rem] text-navy">
               {a.headingLine1}
               <br />
               {a.headingLine2}
