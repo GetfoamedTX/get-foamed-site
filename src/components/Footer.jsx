@@ -63,7 +63,8 @@ export default function Footer() {
           © {year} {config.footer.copyrightName}. All Rights Reserved.
         </p>
         <p className="mt-3 mx-auto max-w-xl text-xs leading-relaxed text-white/50">
-          Privacy: this site uses the Meta Pixel to see which ads bring visitors and booking requests. Meta may set cookies and collect browsing data. Booking form details go only to us and are never sold. You can limit ad tracking in your Facebook ad settings or by blocking cookies in your browser.
+          Privacy: this site uses the Meta Pixel to see which ads bring visitors and booking requests. Meta may set cookies and collect browsing data. Booking form details go only to us and are never sold. You can limit ad tracking in your Facebook ad settings or by blocking cookies in your browser.{" "}
+          <a href="/privacy/" className="underline hover:text-white">Read our privacy policy</a>.
         </p>
       </div>
     </footer>
