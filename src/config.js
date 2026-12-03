@@ -220,6 +220,7 @@ export const config = {
       { src: "/images/gallery-12.webp", alt: "Backyard driveway covered in foam" },
       { src: "/images/gallery-13.webp", alt: "Large foam party event setup" },
       { src: "/images/gallery-14.webp", alt: "Girl running through the foam" },
+      { src: "/images/gallery-15.webp", alt: "Girl with arms out in the foam" },
     ],
   },
 
