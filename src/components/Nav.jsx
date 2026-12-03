@@ -160,7 +160,7 @@ function Logo() {
       <span className="font-display text-xl lg:text-[1.6rem] text-accent-500 tracking-wide leading-none">
         {shortName}
       </span>
-      <span className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-accent-500/15 border border-accent-500/40 px-2.5 py-1 text-[0.6rem] font-700 uppercase tracking-wider text-accent-500">
+      <span className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-accent-500/15 border border-accent-500/40 px-2.5 py-1 text-xs font-700 text-accent-500">
         <Icon name="star" className="w-3 h-3" />
         Veteran-Owned
       </span>

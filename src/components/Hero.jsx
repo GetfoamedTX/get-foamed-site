@@ -24,14 +24,14 @@ export default function Hero() {
 
           {/* Text */}
           <div className="order-2 lg:order-1 text-center lg:text-left">
-            <span className="inline-flex items-center gap-2 rounded-full bg-accent-500/12 ring-1 ring-accent-500/40 px-4 py-1.5 text-sm font-700 uppercase tracking-wider text-accent-600">
+            <span className="inline-flex items-center gap-2 -rotate-2 rounded-md bg-accent-500 px-3 py-1 font-display text-lg tracking-wide text-navy shadow-[3px_3px_0_#0a0a1a]">
               <Icon name="star" className="w-4 h-4" />
               {h.eyebrow}
             </span>
 
-            <h1 className="mt-5 text-4xl sm:text-5xl lg:text-6xl text-navy leading-[1.05]">
+            <h1 className="comic-hero mt-6 text-6xl sm:text-7xl lg:text-8xl">
               {h.headlinePre}
-              <span className="text-accent-500">{h.headlineHighlight}</span>
+              {h.headlineHighlight}
               {h.headlinePost}
             </h1>
 
@@ -59,7 +59,7 @@ export default function Hero() {
                   <div className="font-display text-2xl sm:text-3xl text-accent-500 leading-none">
                     {s.num}
                   </div>
-                  <div className="mt-1 text-xs font-600 uppercase tracking-wider text-slate-500">
+                  <div className="mt-1 text-sm font-600 text-slate-500">
                     {s.label}
                   </div>
                 </div>

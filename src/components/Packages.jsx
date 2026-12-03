@@ -33,7 +33,7 @@ export default function Packages() {
                   className="w-full h-full object-cover object-[center_32%]"
                 />
                 {plan.popular && (
-                  <span className="absolute top-4 right-4 rounded-full bg-accent-500 px-3 py-1 text-[0.65rem] font-800 uppercase tracking-wider text-navy shadow">
+                  <span className="absolute top-4 right-4 -rotate-3 rounded-md bg-accent-500 px-3 py-1 font-display text-lg tracking-wide text-navy shadow-[3px_3px_0_#0a0a1a]">
                     Most Popular
                   </span>
                 )}
@@ -50,15 +50,15 @@ export default function Packages() {
               >
                 <div className="font-display text-2xl tracking-wide">{plan.name}</div>
                 <div className="mt-2 font-display text-4xl leading-none">{plan.price}</div>
-                <div className="mt-2 text-xs uppercase tracking-wider opacity-90">{plan.priceLabel}</div>
+                <div className="mt-2 text-sm font-600 opacity-90">{plan.priceLabel}</div>
               </div>
 
               {/* Body */}
               <div className="flex flex-col flex-1 p-7">
-                <div className="text-xs font-700 uppercase tracking-wider text-brand-600">Best For</div>
+                <div className="text-sm font-700 text-brand-600">Best for</div>
                 <p className="mt-1.5 text-slate-700 leading-snug">{plan.bestFor}</p>
 
-                <div className="mt-5 text-xs font-700 uppercase tracking-wider text-brand-600">
+                <div className="mt-5 text-sm font-700 text-brand-600">
                   {plan.includesLabel}
                 </div>
                 <ul className="mt-3 space-y-2.5 flex-1">
