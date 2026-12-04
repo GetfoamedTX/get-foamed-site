@@ -80,7 +80,7 @@ export const config = {
   /* ---------- Social proof bar (only true, verifiable claims) ---------- */
   socialProof: [
     { icon: "medal", title: "Veteran-Owned", subtitle: "& proudly operated" },
-    { icon: "shield", title: "Insured", subtitle: "Certificate available for every event" },
+    { icon: "shield", title: "Full Service", subtitle: "We run it and clean up" },
     { icon: "sparkles", title: "Non-Toxic Foam", subtitle: "Safe for all ages" },
     { icon: "pin", title: "New Caney Local", subtitle: "Fast response time" },
   ],
@@ -309,7 +309,7 @@ export const config = {
       "Not Sure, Help Me Pick",
     ],
     perks: [
-      { icon: "shield", text: "Veteran-Owned & Insured" },
+      { icon: "shield", text: "Veteran-Owned" },
       { icon: "bolt", text: "Fast Response Time" },
       { icon: "pin", text: "New Caney Local" },
     ],
