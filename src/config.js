@@ -22,12 +22,13 @@ export const config = {
     email: "book@getfoamedtx.com",
     phone: "(832) 378-8764", // shown top-right in the nav (tappable) + footer
     baseLocation: "New Caney, TX",
-    serviceAreaShort: "New Caney • Porter • Kingwood • Humble • Splendora • Conroe • Spring • Greater Houston",
+    serviceAreaShort: "New Caney • Porter • Kingwood • Humble • Atascocita • Splendora • Conroe • Spring",
     serviceAreas: [
       "New Caney",
       "Porter",
       "Kingwood",
       "Humble",
+      "Atascocita",
       "Splendora",
       "Conroe",
       "Spring",
@@ -61,7 +62,7 @@ export const config = {
     headlinePre: "Houston's ",
     headlineHighlight: "Foam",
     headlinePost: " Party Experience",
-    subhead: "Based in New Caney. Serving all of greater Houston.",
+    subhead: "Based in New Caney. Serving Kingwood, Humble, Atascocita, Spring, Conroe, and nearby.",
     primaryCtaLabel: "Book Your Party",
     secondaryCtaLabel: "See Packages",
     secondaryTargetId: "packages",
@@ -81,7 +82,7 @@ export const config = {
   socialProof: [
     { icon: "medal", title: "Veteran-Owned", subtitle: "& proudly operated" },
     { icon: "shield", title: "Full Service", subtitle: "We run it and clean up" },
-    { icon: "sparkles", title: "Non-Toxic Foam", subtitle: "Safe for all ages" },
+    { icon: "sparkles", title: "Non-Toxic Foam", subtitle: "Hypoallergenic and biodegradable" },
     { icon: "pin", title: "New Caney Local", subtitle: "Fast response time" },
   ],
 
@@ -92,15 +93,15 @@ export const config = {
     headingLine2: "Memories For Days.",
     paragraphs: [
       "A foam party is exactly what it sounds like. We show up to your location and create mountains of clean, fluffy foam for everyone to play, dance, and party in.",
-      "Our foam is non-toxic, biodegradable, and hypoallergenic. Safe for all ages. Just tell us when and where, and we handle everything else.",
+      "Our foam is non-toxic, biodegradable, and hypoallergenic. Just tell us when and where, and we handle everything else.",
     ],
     image1: "/images/about-1.webp",
     image2: "/images/about-2.webp",
     benefits: [
       {
         icon: "sparkles",
-        title: "Safe & Non-Toxic",
-        text: "Biodegradable, hypoallergenic foam that's gentle on skin and eyes. Safe for kids and adults.",
+        title: "Non-Toxic Foam",
+        text: "Non-toxic, biodegradable, hypoallergenic foam. We recommend goggles for little ones.",
       },
       {
         icon: "truck",
@@ -255,7 +256,7 @@ export const config = {
     items: [
       {
         q: "Is the foam safe for kids?",
-        a: "Yes! Our foam is non-toxic, biodegradable, and hypoallergenic, and safe for all ages. We recommend goggles for extra comfort and ask guests not to swallow the foam.",
+        a: "Our foam is non-toxic, biodegradable, and hypoallergenic. We recommend goggles for extra comfort and ask guests not to swallow the foam.",
       },
       {
         q: "Is it messy? What about my yard?",
@@ -267,7 +268,7 @@ export const config = {
       },
       {
         q: "Do you travel? What areas do you serve?",
-        a: "We're based in New Caney and serve Porter, Kingwood, Humble, Splendora, Conroe, Spring, and greater Houston. Travel is free within 30 minutes of New Caney. 30 to 45 minutes is $25, 45 to 60 minutes is $50, and anything past an hour is quoted with your party.",
+        a: "We're based in New Caney and serve Porter, Kingwood, Humble, Atascocita, Splendora, Conroe, Spring, and nearby communities. Travel is free within 30 minutes of New Caney. 30 to 45 minutes is $25, 45 to 60 minutes is $50, and anything past an hour is quoted with your party.",
       },
       {
         q: "How many kids can you handle?",
