@@ -127,7 +127,7 @@ export const config = {
       {
         name: "Standard Foam Party",
         image: "/images/pkg-standard.webp",
-        price: "$350",
+        price: "$395",
         priceLabel: "First Hour",
         popular: true,
         bestFor: "Birthdays, backyard parties, and neighborhood parties.",
@@ -286,8 +286,8 @@ export const config = {
     eyebrow: "How Booking Works",
     heading: "Simple, No Surprises",
     steps: [
-      "Send the form below with your date. We'll get back to you fast with availability and your firm total, travel included.",
-      "A non-refundable reservation fee holds your date: $75 for birthday parties, 25% for school, daycare, church, and other organization events. If your plans change, the fee transfers to a new date within 12 months.",
+      "Send the form below with your date. We'll get back to you fast with availability and your firm total.",
+      "A non-refundable reservation fee holds your date: $100 for birthday parties, 25% for school, daycare, church, and other organization events. If your plans change, the fee transfers to a new date within 12 months.",
       "The balance is due at the end of your party, by card in person. Organizations can be invoiced instead, just ask.",
       "You provide a clear, flat space (20×20 ft or bigger), a water hose connection within 100 feet, and a standard 110V outlet within 100 feet. We bring everything else, including music, run the party, and clean up.",
     ],
