@@ -34,6 +34,8 @@ export const config = {
       "Spring",
     ],
     facebookUrl: "https://www.facebook.com/profile.php?id=61589097400718",
+    instagramUrl: "https://www.instagram.com/getfoamedtx_/",
+    tiktokUrl: "https://www.tiktok.com/@getfoamed.tx",
     // Drop your logo file in /public and set this to e.g. "/logo.png".
     // Leave "" to show the styled GET FOAMED text logo.
     logoUrl: "/logo.png",

@@ -55,6 +55,14 @@ export default function Footer() {
               <Icon name="facebook" className="w-4.5 h-4.5" />
               Follow Us On Facebook
             </a>
+            <div className="mt-4 flex justify-center gap-3 text-sm">
+              {b.instagramUrl && (
+                <a href={b.instagramUrl} target="_blank" rel="noopener" className="rounded-full border border-white/30 px-5 py-2 text-white hover:bg-white/10">Instagram</a>
+              )}
+              {b.tiktokUrl && (
+                <a href={b.tiktokUrl} target="_blank" rel="noopener" className="rounded-full border border-white/30 px-5 py-2 text-white hover:bg-white/10">TikTok</a>
+              )}
+            </div>
           </div>
         )}
 
