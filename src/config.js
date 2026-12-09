@@ -290,6 +290,7 @@ export const config = {
       "A non-refundable reservation fee holds your date: $100 for birthday parties, 25% for school, daycare, church, and other organization events. If your plans change, the fee transfers to a new date within 12 months.",
       "The balance is due at the end of your party, by card in person. Organizations can be invoiced instead, just ask.",
       "You provide a clear, flat space (20×20 ft or bigger), a water hose connection within 100 feet, and a standard 110V outlet within 100 feet. We bring everything else, including music, run the party, and clean up.",
+      "Photos and video: we sometimes share party photos and short clips on our website and social media. Want faces left out, or no photos at all? Tell us when you book or on the day, and we'll follow it. For school, daycare, church, and community events, we don't post children's faces without your organization's written OK. We never tag kids or share their names, and we'll take any photo down within 48 hours if you ask.",
     ],
   },
 
