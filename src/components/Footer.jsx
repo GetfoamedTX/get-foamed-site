@@ -44,25 +44,41 @@ export default function Footer() {
 
         <p className="mt-6 text-sm text-white/50 italic">{config.footer.blurb}</p>
 
-        {b.facebookUrl && (
-          <div className="mt-7">
-            <a
-              href={b.facebookUrl}
-              target="_blank"
-              rel="noopener"
-              className="inline-flex items-center gap-2.5 rounded-full bg-[#1877f2] px-7 py-3 font-display text-white text-sm shadow-[0_4px_15px_rgba(24,119,242,0.4)] hover:-translate-y-0.5 transition-transform"
-            >
-              <Icon name="facebook" className="w-4.5 h-4.5" />
-              Follow Us On Facebook
-            </a>
-            <div className="mt-4 flex justify-center gap-3 text-sm">
-              {b.instagramUrl && (
-                <a href={b.instagramUrl} target="_blank" rel="noopener" className="rounded-full border border-white/30 px-5 py-2 text-white hover:bg-white/10">Instagram</a>
-              )}
-              {b.tiktokUrl && (
-                <a href={b.tiktokUrl} target="_blank" rel="noopener" className="rounded-full border border-white/30 px-5 py-2 text-white hover:bg-white/10">TikTok</a>
-              )}
-            </div>
+        {(b.facebookUrl || b.instagramUrl || b.tiktokUrl) && (
+          <div className="mt-7 flex flex-wrap justify-center gap-3">
+            {b.facebookUrl && (
+              <a
+                href={b.facebookUrl}
+                target="_blank"
+                rel="noopener"
+                className="inline-flex items-center gap-2.5 rounded-full px-7 py-3 font-display text-white text-sm hover:-translate-y-0.5 transition-transform bg-[#1877f2] shadow-[0_4px_15px_rgba(24,119,242,0.4)]"
+              >
+                <Icon name="facebook" className="w-4.5 h-4.5" />
+                Follow Us On Facebook
+              </a>
+            )}
+            {b.instagramUrl && (
+              <a
+                href={b.instagramUrl}
+                target="_blank"
+                rel="noopener"
+                className="inline-flex items-center gap-2.5 rounded-full px-7 py-3 font-display text-white text-sm hover:-translate-y-0.5 transition-transform bg-[#d62976] shadow-[0_4px_15px_rgba(214,41,118,0.4)]"
+              >
+                <Icon name="camera" className="w-4.5 h-4.5" />
+                Follow Us On Instagram
+              </a>
+            )}
+            {b.tiktokUrl && (
+              <a
+                href={b.tiktokUrl}
+                target="_blank"
+                rel="noopener"
+                className="inline-flex items-center gap-2.5 rounded-full px-7 py-3 font-display text-white text-sm hover:-translate-y-0.5 transition-transform bg-[#111111] ring-1 ring-white/20 shadow-[0_4px_15px_rgba(0,0,0,0.4)]"
+              >
+                <Icon name="music" className="w-4.5 h-4.5" />
+                Follow Us On TikTok
+              </a>
+            )}
           </div>
         )}
 
