@@ -136,6 +136,20 @@ const paths = {
   ),
   arrowLeft: <path d="M15 5l-7 7 7 7" />,
   arrowRight: <path d="M9 5l7 7-7 7" />,
+  camera: (
+    <>
+      <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" stroke="none" />
+    </>
+  ),
+  music: (
+    <>
+      <path d="M9 18V6l10-2v12" />
+      <circle cx="6.5" cy="18" r="2.5" />
+      <circle cx="16.5" cy="16" r="2.5" />
+    </>
+  ),
   facebook: (
     <path
       d="M14 8.5h2V5.7c-.3-.05-1.3-.2-2.4-.2-2.4 0-4 1.45-4 4.1V11H7v3h2.6v7h3.2v-7H15l.4-3h-2.6V9.9c0-.9.25-1.4 1.2-1.4z"
